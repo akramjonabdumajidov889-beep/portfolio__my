@@ -1,0 +1,176 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f8;
+}
+
+.main-header {
+    text-align: center;
+    background: linear-gradient(to bottom right, red, blue);
+    padding: 10px;
+    color: white;
+}
+
+.main-navbar {
+    display: flex;
+    gap: 30px;
+    justify-content: flex-end;
+}
+
+.main-navbar a {
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    margin: 20px 10px;
+    cursor: pointer;
+}
+
+.main-navbar a:hover {
+    color: white;
+}
+
+.main__sections {
+    max-width: 900px;
+    margin: 0 auto;
+    border-radius: 10px;
+    padding: 0 20px;
+}
+
+.main-section {
+    background: white;
+    margin: 30px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.1);
+}
+
+.main-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 4px solid #1e88e5;
+    margin: 20px 10px;
+}
+
+.main-headings {
+    color: #1e88e5;
+    margin: 20px 10px;
+}
+
+.main-heading {
+    text-transform: uppercase;
+    margin: 5px;
+}
+
+.main-paragraph {
+    margin: 10px 0;
+    opacity: 0.9;
+}
+
+.card {
+    margin-left: 10px;
+}
+
+.card p {
+    margin: 10px;
+}
+
+.card ul, ol , li {
+    margin: 10px 10px;
+}
+
+.card b {
+    margin: 10px 0;
+}
+
+.main-table {
+    width: 100%;    
+    border-collapse: collapse;
+}
+
+.main-table th, td {
+    border: 1px solid #ddd;
+}
+
+.main-table th {
+    padding: 10px;
+    color: white;
+    background: #1e88e5;
+}
+
+.main-table td {
+    padding: 10px;
+    text-align: center;
+}
+
+.hero {
+    padding: 10px;
+}
+
+.main-form input, textarea {
+    width: 100%;
+    border-radius: 4px;
+    padding: 7px;
+    border: 1px solid #ddd;
+    margin: 10px 0;
+}
+
+.gander {
+    padding: 10px;
+}
+
+.gander input {
+    margin: 10px;
+}
+
+.main-btn {
+    background: linear-gradient(to bottom right, blue, red);
+    padding: 10px 24px;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    margin: 0 10px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.main-btn:hover {
+    color: #1e88e5;
+}
+
+video, audio {
+    margin: 10px 10px;
+}
+
+.main-footer {
+    background: linear-gradient(to bottom right, blue, red);
+    padding: 40px;
+    text-align: center;
+    color: white;
+    margin-top: 30px;
+    font-size: 18px;
+}
+
+.main-footer p {
+    margin: 10px 0;
+}
+
+.main-footer a {
+    padding: 10px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;   
+}
+
+.main-footer a:hover {
+    color: #1e88e5;
+    text-decoration: underline;
+}
+
